@@ -15,7 +15,7 @@
 
 ## About
 
-- 💼 **Associate Software Developer** at **Meyi Cloud Solutions** (AWS Advanced Tier Partner, Puducherry) since May 2025
+- 💼 **Associate Software Developer** at **Meyi Cloud Solutions** (AWS Advanced Tier Partner, Puducherry) since May 2026
 - ☁️ Building **serverless backends** with **Node.js, TypeScript, AWS Lambda, API Gateway, PostgreSQL and Drizzle ORM**
 - 🎓 **B.E. Computer Science & Engineering (Data Science)**, Annamalai University: CGPA 8.26 (2026)
 - 🤖 On the side: **agentic AI backends**, **RAG pipelines** and **privacy-first intelligent systems**
@@ -40,7 +40,7 @@
 
 ## Experience
 
-**Associate Software Developer: Meyi Cloud Solutions Pvt. Ltd.** · May 2025 to present
+**Associate Software Developer: Meyi Cloud Solutions Pvt. Ltd.** · May 2026 to present
 
 - Build and maintain **Node.js / TypeScript serverless backends** on AWS Lambda and API Gateway
 - Model and query data with **PostgreSQL and Drizzle ORM**
